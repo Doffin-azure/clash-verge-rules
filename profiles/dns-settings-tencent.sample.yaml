@@ -24,7 +24,6 @@ dns:
   - localhost.ptlogin2.qq.com
   - '*.msftncsi.com'
   - www.msftconnecttest.com
-  - +.code.example.invalid
   - +.tencent.com
   - +.qq.com
   - +.qcloud.com
