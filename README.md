@@ -12,6 +12,8 @@
 | 桌面 Tailscale MagicDNS | [Tailscale 配置说明](profiles/tailscale-direct.md) | 全局扩展脚本 |
 | Android FlClash 内置 Tailscale | [FlClash 配置步骤](profiles/android-flclash-tailscale.md) | 订阅的脚本扩展 |
 
+Rules 模板在 `prepend` 中使用 `DOMAIN-SUFFIX,ankiweb.net,DIRECT`，覆盖 AnkiWeb 的集合和媒体同步域名。重新激活订阅后，在 Anki 点击同步，并在 Clash Verge 的「连接」页核对 AnkiWeb 域名命中 `DIRECT`。
+
 ## 应用并检查
 
 1. 在 Clash Verge Rev 的订阅页面编辑目标订阅。将直连模板的条目合并到 Rules 的 `prepend`，并把 `<DIRECT_GROUP>` 替换为 `DIRECT` 或订阅里已有的直连组。

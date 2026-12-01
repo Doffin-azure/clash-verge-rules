@@ -3,6 +3,9 @@
 # Direct group: ❌不代理
 
 prepend:
+  # AnkiWeb collection and media sync
+  - DOMAIN-SUFFIX,ankiweb.net,DIRECT
+
   # ===== 私有网络 / 内网 / 校园网（放最前，优先级最高）=====
   - GEOIP,private,❌不代理,no-resolve
   - GEOIP,LAN,❌不代理,no-resolve

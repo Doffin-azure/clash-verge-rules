@@ -2,6 +2,9 @@
 # Direct group: 🎯 全球直连
 
 prepend:
+  # AnkiWeb collection and media sync
+  - DOMAIN-SUFFIX,ankiweb.net,DIRECT
+
   # ===== 私有网络 / 内网 / 校园网（放最前，优先级最高）=====
   - GEOIP,private,🎯 全球直连,no-resolve
   - GEOIP,LAN,🎯 全球直连,no-resolve
